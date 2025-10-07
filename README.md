@@ -1,2 +1,2 @@
-# fuzzyEdgeAI
+# fuzzeEdgeAI
 TBD
